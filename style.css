@@ -1,0 +1,283 @@
+/* Genel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Üst Menü */
+header {
+    background-color: #d32f2f;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+}
+
+/* Hero Bölümü */
+.hero {
+    background: url("resim/anasayfa1rsm.jpg") no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #ffeb3b;
+    color: #000;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #fbc02d;
+}
+
+/* Bilgilendirme Bölümü */
+.info {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.info h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.info p {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    color: #555;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #d32f2f;
+}
+
+/* Alt Kısım */
+footer {
+    background-color: #d32f2f;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+/* Kayıt Formu */
+.register {
+    background-color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.register form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.register input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.register .btn {
+    background-color: #d32f2f;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.register .btn:hover {
+    background-color: #b71c1c;
+}
+
+#registerMessage {
+    margin-top: 15px;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+/* Aktif Menü */
+nav a.active {
+    color: #ffeb3b;
+    text-decoration: underline;
+}
+/* Sadece kullanici.html için gerekli stil eklemeleri */
+.page-content {
+    /* Genel sayfayı ortalamak ve boşluk bırakmak için */
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+.page-content h1 {
+    color: #d32f2f; /* Başlık rengini tema rengiyle eşleştir */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+.user-card {
+    border: 2px solid #ffeb3b; /* Tema renginde kalın border */
+    padding: 30px;
+    margin: 30px auto; /* Ortalamak için */
+    max-width: 500px;
+    border-radius: 10px;
+    background: #fff3e0; /* Hafif arka plan */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.user-card h2 {
+    color: #d32f2f;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.user-card p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.user-card strong {
+    color: #000;
+}
+
+#logoutBtn {
+    background-color: #333; /* Çıkış butonu için farklı, koyu bir renk */
+    color: #fff;
+    font-weight: normal;
+    transition: background 0.3s;
+}
+
+#logoutBtn:hover {
+    background-color: #000;
+}
+/* Renk Listesi Modern Tasarımı */
+.renk-listesi {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 15px;
+    margin: 20px auto 40px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.renk-listesi li {
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-size: 0.95em;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.renk-listesi li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Renklere Özel Arka Plan ve Kenarlıklar */
+.renk-listesi li.beyaz { background-color: #f8f9fa; border-color: #dee2e6; color: #333; }
+.renk-listesi li.sari { background-color: #fff9c4; border-color: #fbc02d; color: #856404; }
+.renk-listesi li.kirmizi { background-color: #ffcdd2; border-color: #d32f2f; color: #b71c1c; }
+.renk-listesi li.mavi { background-color: #bbdefb; border-color: #1976d2; color: #0d47a1; }
+.renk-listesi li.bilgi { background-color: #e1f5fe; border-color: #03a9f4; color: #01579b; }
